@@ -17,9 +17,9 @@ With the update to a new codebase, [nshmp-haz](https://github.com/usgs/nshmp-haz
 The USGS NSHMP is committed to supporting current and prior model releases in any given region via web services. The table below provides a summary of all NSHM releases and their corresponding version numbers.
 
 Region | Year | Version | Static | Dynamic | Notes |
------- | ---- | ------- | ------ | ------- | ----- |
+-------|:----:|:-------:|:------:|:-------:|-------|
 Conterminous U.S. | [2014](https://earthquake.usgs.gov/hazards/hazmaps/conterminous/index.php#2014) | [v4.1.0](https://github.com/usgs/nshmp-model-cous-2014/releases/tag/v4.1.0) | |✅| |
-Conterminous U.S. | [2014](https://earthquake.usgs.gov/hazards/hazmaps/conterminous/index.php#2014) | [v4.0.0](https://github.com/usgs/nshmp-haz-fortran/releases/tag/nshm2014r1) | ✅ | | ASCE7-16 |
+Conterminous U.S. | [2014](https://earthquake.usgs.gov/hazards/hazmaps/conterminous/index.php#2014) | [v4.0.0](https://github.com/usgs/nshmp-haz-fortran/releases/tag/nshm2014r1) |✅| | ASCE7-16 |
 Conterminous U.S. | [2008](https://earthquake.usgs.gov/hazards/hazmaps/conterminous/index.php#2008) | v3.3.0 | |✅| |
 Conterminous U.S. | [2008](https://earthquake.usgs.gov/hazards/hazmaps/conterminous/index.php#2008) | [v3.2.0](https://github.com/usgs/nshmp-haz-fortran/releases/tag/nshm2008r3) |✅| | |
 Conterminous U.S. | [2008](https://earthquake.usgs.gov/hazards/hazmaps/conterminous/index.php#2008) | v3.1.0 |✅| | ASCE7-10 |
