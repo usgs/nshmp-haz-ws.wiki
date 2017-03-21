@@ -1,9 +1,9 @@
 
-**nshmp-haz-ws** is a Java library developed by the U.S. Geological Survey (USGS) earthquake hazards program ([EHP] (http://earthquake.usgs.gov)) to support web services built on top of the [nshmp-haz](https://github.com/usgs/nshmp-haz) PSHA library.
+**nshmp-haz-ws** is a Java library developed by the U.S. Geological Survey (USGS) earthquake hazards program ([EHP](http://earthquake.usgs.gov)) to support web services built on top of the [nshmp-haz](https://github.com/usgs/nshmp-haz) PSHA library.
 
 This documentation describes components of the new USGS NSHMP [Unified Hazard Tool (UHT)](https://earthquake.usgs.gov/hazards/interactive/), including descriptions or examples of:
-* The different [editions](#editions) of the hazard models the NSHMP produces.
-* [Static vs. dynamic](#static-vs-dymanic) data.
+* The different [editions](#editions-explained) of the hazard models the NSHMP produces.
+* [Static vs. dynamic](#static-vs-dynamic) data.
 * Common [use cases](#use-cases).
 
 This documentation is being actively updated and improved based on user feedback for the UHT. It will supercede or supplant the limited documentation currently available via the [Documentation & Help](https://earthquake.usgs.gov/hazards/interactive/documentation.php) on the application page.
@@ -48,7 +48,7 @@ It is important for users to know which edition they should be using. For instan
 
 ### Use Cases
 
-##### How do I get the PGA value for a specific return period (e.g. 2475 years)?
+#### How do I get the PGA value for a specific return period (e.g. 2475 years)?
 
 This information was formerly available via the Hazard Curve Application and various Interactive Deaggregation applications.
 
@@ -61,7 +61,7 @@ __What is a response spectrum?__ The _Reponse Spectrum_ plot shows the ground mo
 
 3. __Hazard Curve panel__: _Response Spectrum_ plot; hover over the points to get the ground motion value for the `Spectral Period` and `Time Horizon` of interest. The first point (at x = 0.0) is always PGA. In the near future, we will be adding a label to the response spectrum plot that shows the selected spectral period and corresponding ground motion level, the information currently displayed in the pop-up.
 
-##### How do I perform a deaggregation?
+#### How do I perform a deaggregation?
 
 This information was formerly available via various Interactive Deaggregation applications.
 
