@@ -13,7 +13,7 @@ I have a question or suggestion; how can I provide feedback?
 
 Application | Year | Status |
 ------------|:----:|:------:|
-Custom Hazard Maps<sup>†</sup>                            | multiple | ❌|✅|✴️  <pan style="color:orange">UHT</span>
+Custom Hazard Maps<sup>†</sup>                            | multiple | ❌✅✴️  <pan style="color:orange">UHT</span>
 Earthquake Probabiltiy Maps<sup>†</sup>                   | multiple | <span style="color:orange">UHT</span>
 Hazard Curve Tool<sup>††</sup>                            | multiple | <span style="color:green">UHT</span>
 Deaggregation (a.k.a Interactive Deaggregation)           |          | 
