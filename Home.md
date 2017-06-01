@@ -75,3 +75,9 @@ KNOWN ISSUES:
 * Deaggregation bars overrun plot boundaries
 * `Download Deaggregation Report` link does not work. This is a known issue with recent versions of Internet Explorer; please use Chrome until this can be fixed.
 
+### Web Services
+
+TODO note difference between static and dynamic services (above)
+
+
+
