@@ -13,7 +13,7 @@ I have a question or suggestion; how can I provide feedback?
 
 Application | Year | Status |
 ------------|:----:|:------:|
-Custom Hazard Maps<sup>†</sup>                            | multiple | ✴️ 
+Custom Hazard Maps<sup>†</sup>                            | multiple | ❌✅✴️ 
 Earthquake Probabiltiy Maps<sup>†</sup>                   | multiple | ✴️ 
 Hazard Curve Tool<sup>††</sup>                            | multiple | ✅
 Deaggregation (a.k.a Interactive Deaggregation)           |          | 
