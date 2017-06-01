@@ -13,7 +13,7 @@ I have a question or suggestion; how can I provide feedback?
 
 Application | Year | Status |
 ------------|:----:|:------:|
-Custom Hazard Maps<sup>†</sup>                            | multiple | <span style="color:orange">UHT</span>
+Custom Hazard Maps<sup>†</sup>                            | multiple | ❌|✅|✴️  <pan style="color:orange">UHT</span>
 Earthquake Probabiltiy Maps<sup>†</sup>                   | multiple | <span style="color:orange">UHT</span>
 Hazard Curve Tool<sup>††</sup>                            | multiple | <span style="color:green">UHT</span>
 Deaggregation (a.k.a Interactive Deaggregation)           |          | 
@@ -34,9 +34,13 @@ Fault Source Database Search<sup>‡</sup>                  | multiple | <span s
 Vs30 Global Map Server<sup>‡‡</sup>                       |          | <span style="color:red">retired</span>
 
 ><sup>†</sup> Custom hazard and earthquake probability maps are now included in the _Earthquake Hazard and Probability Maps_ module of the UHT. The current set of layers is limited but will be expanded in the future.  
+>  
 ><sup>††</sup> The legacy _Hazard Curve Tool_ reported precomputed, static hazard curves for multiple site classes and spectral periods, and for the 2008 Conterminous U.S. model exclusively. This functionality has been transferred to the UHT, along with support for numerous outher models. See also the explanation of [Editions](home#editions-explained).  
+>  
 ><sup>†††</sup> Banded deaggregation will likely be replaced by the ability to deaggregate on the probability of _occurrence_, as opposed to _exceedance_.  
+>  
 ><sup>‡</sup> The fault source map and database search tools that accompanied many model releases are now available in updated locations. For example, for the 2014 Conterminous U.S. model see this [map](https://earthquake.usgs.gov/hazards/qfaults/map/#hazfaults2014) and [database](https://earthquake.usgs.gov/cfusion/hazfaults_2014_search) search. The fault source maps are slated for inclusion in the _Earthquake Hazard and Probability Maps_ module of the UHT.  
+>  
 ><sup>‡‡</sup> A web service replacement for the the global Vs30 map server is planned.  
 
 
