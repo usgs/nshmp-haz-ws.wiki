@@ -1,6 +1,6 @@
 
 ### Frequently Asked Questions
-What is the Unified Hazard Tool (UHT)?
+What is the Unified Hazard Tool (UHT)?  
 How long will the UHT be supported?  
 Will the URL of the tool change?  
 What are strengths and limitations of UHT?  
@@ -32,6 +32,11 @@ Conditional Spectrum (deaggregation add-on)               |          | ✴️
 Fault Source Map<sup>‡</sup>                              | multiple | ✳️
 Fault Source Database Search<sup>‡</sup>                  | multiple | ✳️
 Vs30 Global Map Server<sup>‡‡</sup>                       |          | ❌
+
+✅ = implemented in UHT
+✴️  = under development for inclusion in UHT
+✳️  = replaced with alternate tool
+❌ = retired
 
 <sup>†</sup> Custom hazard and earthquake probability maps are now included in the _Earthquake Hazard and Probability Maps_ module of the UHT. The current set of layers is limited but will be expanded in the future. Earthquake probabilities for a site of interest, however, are available via a [web service](home#web-services).
   
