@@ -1,6 +1,6 @@
 
 ### Frequently Asked Questions
-What is the Unified Hazard Tool (UHT)?  
+[#what-is-the-unified-hazard-tool-uht](What is the Unified Hazard Tool (UHT)?)  
 How long will the UHT be supported?  
 Will the URL of the tool change?  
 What are strengths and limitations of UHT?  
@@ -9,7 +9,7 @@ Why were the exiting tools retired?
 Are the web-services underlying the UHT documented and available for use?  
 I have a question or suggestion; how can I provide feedback?  
 
-###### What is the Unified Hazard Tool (UHT)?
+##### What is the Unified Hazard Tool (UHT)?
 
 ### Legacy tools
 
