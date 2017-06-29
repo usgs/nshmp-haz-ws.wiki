@@ -9,6 +9,8 @@ Why were the exiting tools retired?
 Are the web-services underlying the UHT documented and available for use?  
 I have a question or suggestion; how can I provide feedback?  
 
+###### What is the Unified Hazard Tool (UHT)?
+
 ### Legacy tools
 
 Application | Year | Status |
@@ -34,11 +36,11 @@ Fault Source Database Search<sup>‡</sup>                  | multiple | ✳️
 Vs30 Global Map Server<sup>‡‡</sup>                       |          | ❌
 
 ✅ = implemented in UHT  
-✴️  = partial implementation or under development for inclusion in UHT  
 ✳️  = updated tool with new URL  
+✴️  = partial implementation or under development for inclusion in UHT  
 ❌ = retired  
 
-<sup>†</sup> Custom hazard and earthquake probability maps are now included in the _Earthquake Hazard and Probability Maps_ module of the UHT. The current set of layers is limited but will be expanded in the future. Earthquake probabilities for a site of interest, however, are available via a [web service](home#web-services).
+<sup>†</sup> Custom hazard and earthquake probability maps are now included in the _Earthquake Hazard and Probability Maps_ module of the UHT. The current set of layers is limited but will be expanded in the future. Earthquake probabilities for a site of interest are available via a [web service](home#web-services).
   
 <sup>††</sup> The legacy _Hazard Curve Tool_ reported precomputed, static hazard curves for multiple site classes and spectral periods, and for the 2008 Conterminous U.S. model exclusively. This functionality has been transferred to the UHT, along with support for numerous outher models. See also the explanation of [Editions](home#editions-explained).
   
