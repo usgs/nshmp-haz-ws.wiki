@@ -1,4 +1,4 @@
-[Home](home)
+[Home](home)  
 [Editions Explained](home#editions-explained)  
 [Static vs. Dynamic Data](home#static-vs-dynamic)  
 [Use Cases](home#use-cases)  

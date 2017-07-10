@@ -22,16 +22,16 @@ Not anytime soon. If and when it does, a redirect will be used. We apologize tha
 ### What are the strengths and limitations of the UHT?
 TODO
 
-###Where are the earthquake rate, deaggregation, and other tools now?
+### Where are the earthquake rate, deaggregation, and other tools now?
 TODO
 
-###Why were the existing tools retired?
+### Why were the existing tools retired?
 TODO
 
-###Are the web-services underlying the UHT documented and available for use?
+### Are the web-services underlying the UHT documented and available for use?
 TODO
 
-###I have a question or suggestion; how can I provide feedback?
+### I have a question or suggestion; how can I provide feedback?
 TODO
 
 ### Are time-dependent models supported?
