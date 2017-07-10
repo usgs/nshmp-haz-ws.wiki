@@ -1,5 +1,5 @@
 [Editions Explained](#editions-explained)  
 [Static vs. Dynamic Data](#static-vs-dynamic)  
 [Use Cases](#use-cases)  
-[Legacy Tools](legacy-tools)
-[Frequently Asked Questions (FAQs)](frequently-asked-questions)
+[Legacy Tools](legacy-tools)  
+[Frequently Asked Questions (FAQs)](frequently-asked-questions)  
