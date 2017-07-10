@@ -2,11 +2,11 @@
 [What is the Unified Hazard Tool (UHT)?](#what-is-the-unified-hazard-tool-uht)  
 [How long will the UHT be supported?](#how-long-will-the-uht-be-supported)  
 [Will the URL of the tool change?](#will-the-url-of-the-tool-change)  
-What are strengths and limitations of UHT?  
-Where are the earthquake rate, deaggregation, and other tools now?  
-Why were the exiting tools retired?  
-Are the web-services underlying the UHT documented and available for use?  
-I have a question or suggestion; how can I provide feedback?  
+[What are the strengths and limitations of the UHT?](#what-are-the-strengths-and-limitations-of-the-uht)  
+[Where are the earthquake rate, deaggregation, and other tools now?](#where-are-the-earthquake-rate-deaggregation-and-other-tools-now)  
+[Why were the existing tools retired?](#why-were-the-existing-tools-retired)  
+[Are the web-services underlying the UHT documented and available for use?](#are-the-web-services-underlying-the-uht-documented-and-available-for-use)  
+[I have a question or suggestion; how can I provide feedback?](#i-have-a-question-or-suggestion-how-can-i-provide-feedback)  
 [Are time dependent models supported?](#are-time-dependent-models-supported)  
 [How are UCERF3 deaggregations handled?](#how-are-ucerf3-deaggregations-handled)  
 
@@ -17,7 +17,22 @@ The Unified Hazard Tool provides a single, streamlined interface for accessing v
 Indefinitely.
 
 ### Will the URL of the tool change?
-Not anytime soon. If and when it does, a redirect will be used. We apologize that this was not done with retirement of our legacy tool set.
+Not anytime soon. If and when it does, a redirect will be used. We apologize that this was not done when retiring our legacy tool set.
+
+### What are the strengths and limitations of the UHT?
+TODO
+
+###Where are the earthquake rate, deaggregation, and other tools now?
+TODO
+
+###Why were the existing tools retired?
+TODO
+
+###Are the web-services underlying the UHT documented and available for use?
+TODO
+
+###I have a question or suggestion; how can I provide feedback?
+TODO
 
 ### Are time-dependent models supported?
 All USGS models and data provided by the UHT are time-independent. This may change in the future.
