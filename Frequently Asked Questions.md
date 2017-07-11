@@ -1,5 +1,5 @@
 
-### General
+#### General
 * [What is the Unified Hazard Tool (UHT)?](#what-is-the-unified-hazard-tool-uht)  
 * [How long will the UHT be supported?](#how-long-will-the-uht-be-supported)  
 * [Will the URL of the tool change?](#will-the-url-of-the-tool-change)  
@@ -9,10 +9,10 @@
 * [Are the web-services underlying the UHT documented and available for use?](#are-the-web-services-underlying-the-uht-documented-and-available-for-use)  
 * [I have a question or suggestion; how can I provide feedback?](#i-have-a-question-or-suggestion-how-can-i-provide-feedback)  
 
-### Models & Editions
+#### Models & Editions
 * [Are time dependent models supported?](#are-time-dependent-models-supported)  
 
-### Deaggregation
+#### Deaggregation
 * [How are UCERF3 deaggregations handled?](#how-are-ucerf3-deaggregations-handled)  
 * [How do I generate a PDF deaggregation report?](#how-do-i-generate-a-pdf-deaggregation-report)
 * [Where is the geographic deaggregation option?](#where-is-geographic-deaggregation)
@@ -21,14 +21,13 @@
 
 ## General
 
-
-###### What is the Unified Hazard Tool (UHT)?
+#### What is the Unified Hazard Tool (UHT)?
 The Unified Hazard Tool provides a single, streamlined interface for accessing various USGS National Seismic Hazard Models (NSHMs) and data derived therefrom. One may use the UHT to obtain probabilistic hazard curves, perform deaggregations of seismic hazard, as well as obtain earthquake rate and probability data. The UHT replaces a suite of independent tools formerly available on the USGS website.
 
-###### How long will the UHT be supported?
+#### How long will the UHT be supported?
 Indefinitely.
 
-###### Will the URL of the tool change?
+#### Will the URL of the tool change?
 Not anytime soon. If and when it does, a redirect will be used. We apologize that this was not done when retiring our legacy tool set.
 
 #### What are the strengths and limitations of the UHT?
