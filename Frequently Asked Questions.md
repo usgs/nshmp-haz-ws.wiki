@@ -22,13 +22,13 @@
 ## General
 
 
-##### What is the Unified Hazard Tool (UHT)?
+###### What is the Unified Hazard Tool (UHT)?
 The Unified Hazard Tool provides a single, streamlined interface for accessing various USGS National Seismic Hazard Models (NSHMs) and data derived therefrom. One may use the UHT to obtain probabilistic hazard curves, perform deaggregations of seismic hazard, as well as obtain earthquake rate and probability data. The UHT replaces a suite of independent tools formerly available on the USGS website.
 
-##### How long will the UHT be supported?
+###### How long will the UHT be supported?
 Indefinitely.
 
-#### Will the URL of the tool change?
+###### Will the URL of the tool change?
 Not anytime soon. If and when it does, a redirect will be used. We apologize that this was not done when retiring our legacy tool set.
 
 #### What are the strengths and limitations of the UHT?
