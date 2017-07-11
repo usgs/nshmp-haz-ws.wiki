@@ -1,4 +1,4 @@
-The following table lists the National Seismic Hazard Mapping Project (NSHMP) online tools that were recently retired. Many of the tools were model edition sepcific. Most have been replaced by, or will soon be added to, the new [Unified Hazard Tool (UHT)](https://earthquake.usgs.gov/hazards/interactive/) or the services that underlie it (TODO link).
+The following table lists the National Seismic Hazard Mapping Project (NSHMP) online tools that were recently retired. Many of the tools were model edition sepcific. Most have been replaced by, or will soon be added to, the new [Unified Hazard Tool (UHT)](https://earthquake.usgs.gov/hazards/interactive/) or the [web-services](home#web-services) that underlie it.
 
 Application | Year | Status |
 ------------|:----:|:------:|
