@@ -2,28 +2,28 @@ The following table lists the National Seismic Hazard Mapping Project (NSHMP) on
 
 Application | Year | Status |
 ------------|:----:|:------:|
-Custom Hazard Maps<sup>†</sup>                            | multiple | ✴️ 
-Earthquake Probabiltiy Maps<sup>†</sup>                   | multiple | ✴️ 
-Hazard Curve Tool<sup>††</sup>                            | multiple | ✅
+Custom Hazard Maps<sup>†</sup>                            | multiple | :large_orange_diamond:
+Earthquake Probabiltiy Maps<sup>†</sup>                   | multiple | :large_orange_diamond:
+Hazard Curve Tool<sup>††</sup>                            | multiple | :white_check_mark:
 Deaggregation (a.k.a Interactive Deaggregation)           |          | 
-&nbsp;&nbsp;&nbsp;– Conterminous U.S.                     | 2014     | ✅
-&nbsp;&nbsp;&nbsp;– Conterminous U.S.                     | 2008     | ✅
+&nbsp;&nbsp;&nbsp;– Conterminous U.S.                     | 2014     | :white_check_mark:
+&nbsp;&nbsp;&nbsp;– Conterminous U.S.                     | 2008     | :white_check_mark:
 &nbsp;&nbsp;&nbsp;– Conterminous U.S.                     | 2002     | ❌
 &nbsp;&nbsp;&nbsp;– Conterminous U.S.                     | 1996     | ❌
-&nbsp;&nbsp;&nbsp;– Alaska                                | 2007     | ✅
+&nbsp;&nbsp;&nbsp;– Alaska                                | 2007     | :white_check_mark:
 &nbsp;&nbsp;&nbsp;– Alaska                                | 1999     | ❌
-&nbsp;&nbsp;&nbsp;– American Samoa                        | 2012     | ✴️ 
-&nbsp;&nbsp;&nbsp;– Guam &amp; Northern Mariana Islands   | 2012     | ✴️ 
-&nbsp;&nbsp;&nbsp;– Hawaii                                | 1998     | ✴️ 
-&nbsp;&nbsp;&nbsp;– Puerto Rico &amp; U.S. Virgin Islands | 2003     | ✴️ 
+&nbsp;&nbsp;&nbsp;– American Samoa                        | 2012     | :large_orange_diamond:
+&nbsp;&nbsp;&nbsp;– Guam &amp; Northern Mariana Islands   | 2012     | :large_orange_diamond:
+&nbsp;&nbsp;&nbsp;– Hawaii                                | 1998     | :large_orange_diamond:
+&nbsp;&nbsp;&nbsp;– Puerto Rico &amp; U.S. Virgin Islands | 2003     | :large_orange_diamond:
 Banded Deaggregation<sup>†††</sup>                        |          | ❌
 Conditional Spectrum (deaggregation add-on)<sup>†††</sup> |          | :large_orange_diamond:
 Fault Source Map<sup>‡</sup>                              | multiple | ✳️
 Fault Source Database Search<sup>‡</sup>                  | multiple | ✳️
 Vs30 Global Map Server<sup>‡‡</sup>                       |          | ❌
 
-✅ = implemented in UHT  
-✳️  = updated tool with new URL  
+:white_check_mark: = implemented in UHT  
+:eight_spoked_asterisk: = updated tool with new URL  
 :large_orange_diamond: = partial implementation or under development for inclusion in UHT  
 ❌ = retired  
 
