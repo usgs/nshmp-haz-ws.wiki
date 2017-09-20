@@ -23,13 +23,13 @@ cd /path/to/nshmp-haz-ws
 
 ... creates a deployable [WAR](https://en.wikipedia.org/wiki/WAR_(file_format)) file in `nshmp-haz-ws/build/libs`.
 
-### To build, run, and test web applications using Eclipse, install:
+#### To build, run, and test web applications using Eclipse, install:
 * [Eclipse IDE for Java EE Developers](https://www.eclipse.org/downloads/eclipse-packages/)
 * [Apache Tomcat 8.0](https://tomcat.apache.org)
 
 Please see [`build.gradle`](https://github.com/usgs/nshmp-haz-ws/blob/master/build.gradle) for additional details on configuring paths to model directories.
 
-##### Eclipse configuration and execution:
+#### Eclipse configuration and execution:
 * Set the Java 8 JDK installation as the default: `Preferences > Java > Installed JREs`  
 * Set up a Tomcat server: `Preferences > Server > Runtime Environments > Add...`  
 * Import *nshmp-haz*: `File > Import > Gradle > Existing Gradle Project`  
