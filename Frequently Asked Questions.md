@@ -11,7 +11,7 @@
 
 ### Models & Editions
 * [What models are supported?](#what-models-are-supported)
-* [Is the 2002 Conterminous U.S. model available?](#is-the-conterminous-us-2002-model-supported)
+* [Is the 2002 Conterminous U.S. model still available?](#is-the-conterminous-us-2002-model-supported)
 * [Are time dependent models supported?](#are-time-dependent-models-supported)  
 * [Why are some site classes and spectral periods disabled?](#why-are-some-site-classes-and-spectral-periods-disabled)
 * [How do I enter a custom site class or Vs30?](#how-do-i-enter-a-custom-site-class-or-vs30)
@@ -55,8 +55,8 @@ Developers of the UHT can be reached via the ["Question or comments?"](mailto:pm
 #### What models are supported?
 Our goal is to support static data and dynamic calculations in the UHT using the current and prior model in any given region. For the Conterminous U.S., we therefore provide access to the 2008 and 2014 models and related data. In other regions, for example Hawaii where the last model update was in 1998, we've decided to delay support for dynamic calculations (e.g. deaggregation) until we've updated the model itself, an effort that is currently underway.
 
-#### Is the 2002 Conterminous U.S. model available?
-[See above](#what-models-are-supported). The 2002 data and publications are still available [here](https://earthquake.usgs.gov/hazards/hazmaps/conterminous/index.php#2002).
+#### Is the 2002 Conterminous U.S. model supported?
+Unfortunately, no; [see above](#what-models-are-supported). The 2002 raw data and publications are still available [here](https://earthquake.usgs.gov/hazards/hazmaps/conterminous/index.php#2002).
 
 #### Are time-dependent models supported?
 All USGS models and data provided by the UHT are time-independent. This may change in the future.
