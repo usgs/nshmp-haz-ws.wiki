@@ -2,6 +2,6 @@
 [Building & Running](building-&-running)  
 [Editions Explained](editions-explained)  
 [Use Cases](use-cases)  
-[Web Services](web-services)
+[Web Services](web-services)  
 [Legacy Tools](legacy-tools)  
 [FAQs](frequently-asked-questions)  

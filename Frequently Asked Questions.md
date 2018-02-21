@@ -10,8 +10,10 @@
 * [I have a question or suggestion; how can I provide feedback?](#i-have-a-question-or-suggestion-how-can-i-provide-feedback)  
 
 ### Models & Editions
+* [What models are supported?](#what-models-are-supported)
+* [Is the 2002 Conterminous U.S. model available?](#is-the-conterminous-us-2002-model-supported)
 * [Are time dependent models supported?](#are-time-dependent-models-supported)  
-* [Why are some site classes and spectral periods disabled?](#why-are-some-site-classes-and-spectral-periods disabled)
+* [Why are some site classes and spectral periods disabled?](#why-are-some-site-classes-and-spectral-periods-disabled)
 * [How do I enter a custom site class or Vs30?](#how-do-i-enter-a-custom-site-class-or-vs30)
 
 ### Deaggregation
@@ -50,6 +52,12 @@ Developers of the UHT can be reached via the ["Question or comments?"](mailto:pm
 
 ## Models & Editions
 
+#### What models are supported?
+Our goal is to support static data and dynamic calculations in the UHT using the current and prior model in any given region. For the Conterminous U.S., we therefore provide access to the 2008 and 2014 models and related data. In other regions, for example Hawaii where the last model update was in 1998, we've decided to delay support for dynamic calculations (e.g. deaggregation) until we've updated the model itself, an effort that is currently underway.
+
+#### Is the 2002 Conterminous U.S. model available?
+[See above](#what-models-are-supported). The 2002 data and publications are still available [here](https://earthquake.usgs.gov/hazards/hazmaps/conterminous/index.php#2002).
+
 #### Are time-dependent models supported?
 All USGS models and data provided by the UHT are time-independent. This may change in the future.
 
@@ -62,6 +70,7 @@ The UHT provides both [static and dynamic](home#static-vs-dynamic) data. Static 
 ## Deaggregation
 
 #### How do I generate a PDF deaggregation report?
+
 
 #### Where is the geographic deaggregation option?
 Geographic deaggregation was an option in the legacy deaggregation tools. The UHT does not currently generate an aerial perspective plot as was available previously, however the *Deaggregation Contributors* list reports location data for those sources that significantly contribute to hazard at a site. We are considering adding a downloadable Google Earth KML to the deaggregation results, or may spend time developing a new perspective plot. We welcome any [feedback](mailto:pmpowers+uht@usgs.gov?subject=EHP%20Website%20Email%20) on what users would prefer.

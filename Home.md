@@ -3,7 +3,7 @@
 
 This documentation describes components of the new USGS NSHMP [Unified Hazard Tool (UHT)](https://earthquake.usgs.gov/hazards/interactive/), including descriptions or examples of:
 * The different [editions](editions-explained) of the hazard models the NSHMP produces.
-* [Static vs. dynamic](#static-vs-dynamic) data.
+* [Static vs. dynamic](editions-explained#static-vs-dynamic) data.
 * Common [use cases](use-cases).
 
 This documentation is being actively updated and improved based on user feedback for the UHT. It will supercede or supplant the limited documentation currently available via the [Documentation & Help](https://earthquake.usgs.gov/hazards/interactive/documentation.php) on the application page.
