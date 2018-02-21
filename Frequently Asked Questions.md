@@ -20,7 +20,8 @@
 * [How do I generate a PDF deaggregation report?](#how-do-i-generate-a-pdf-deaggregation-report)
 * [Where is the geographic deaggregation option?](#where-is-the-geographic-deaggregation-option)
 * [Where is the conditional spectrum option?](#where-is-the-conditional-spectrum-option)
-* [How are UCERF3 deaggregations handled?](#how-are-ucerf3-deaggregations-handled)  
+* [How are UCERF3 deaggregations handled?](#how-are-ucerf3-deaggregations-handled)
+* [What are 'Recovered targets'?](#what-are-recovered-targets)
 
 
 ## General
@@ -80,6 +81,9 @@ Conditional spectrum was an option in the legacy deaggregation tools. We are act
 
 #### How are UCERF3 deaggregations handled?
 [UCERF3](http://www.wgcep.org/UCERF3) is the California component of the 2014 USGS National Seismic hazard Model (NSHM). It relaxes fault segmentation, allowing for "multi-fault ruptures", and therefore provides rates for hundreds-of-thousands of possible rupture geometries within the California fault network, where all named, mapped, 'parent' faults have been discretized into ~7 km long sections. When deaggregating, the list of contributing sources to hazard at a site is very long with no individual rupture or ruptures contributing significantly to the total hazard. To address this, the deaggregation service behind the UHT aggregates contributions on a per-fault-section basis, with rupture contributions only ever counted once. The UHT deaggregation contributor list shows those sections, identified by a 'parent' fault name and section index, which contribute most to hazard at a site. Under the hood, the total contribution of a section is also decomposed by magnitude, however we do not report these value at this time, just the mean magnitude for the section.
+
+#### What are 'Recovered targets'?
+When deaggregating hazard, the target ground motion at which to deaggregate is selected via interpolation using the specified time horizon in the UHT. This target ground motion is rarely the same as one of the original hazard ordinates, so in performing the deaggregation, the contribution to hazard at the specified ground motion is computed for all sources, with the sum of the contributions generally coming in a few percent lower than that computed via interpolation of the total hazard curve. UHT deaggregations also do not consider the additional epistemic uncertainty applied to ground motion models used in the Western U.S.
 
 
 
