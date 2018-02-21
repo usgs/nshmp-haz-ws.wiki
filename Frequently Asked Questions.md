@@ -18,7 +18,7 @@
 
 ### Deaggregation
 * [How do I generate a PDF deaggregation report?](#how-do-i-generate-a-pdf-deaggregation-report)
-* [Where is the geographic deaggregation option?](#where-is-geographic-deaggregation)
+* [Where is the geographic deaggregation option?](#where-is-the-geographic-deaggregation-option)
 * [Where is the conditional spectrum option?](#where-is-the-conditional-spectrum-option)
 * [How are UCERF3 deaggregations handled?](#how-are-ucerf3-deaggregations-handled)  
 
@@ -56,7 +56,7 @@ Developers of the UHT can be reached via the ["Question or comments?"](mailto:pm
 Our goal is to support static datasets and dynamic calculations in the UHT using the current and prior model in any given region. For the Conterminous U.S., we therefore provide access to the 2008 and 2014 models and related data. In other regions, for example Hawaii where the last model update was in 1998, we've decided to delay support for dynamic calculations (e.g. deaggregation) until we've updated the model itself, an effort that is currently underway.
 
 #### Is the 2002 Conterminous U.S. model supported?
-Unfortunately, no; [see above](#what-models-are-supported). The 2002 raw data and publications are still available [here](https://earthquake.usgs.gov/hazards/hazmaps/conterminous/index.php#2002). We recommend users try to use the much improved 2008 model if possible.
+Unfortunately, no. [See above](#what-models-are-supported). The 2002 raw data and publications are still available [here](https://earthquake.usgs.gov/hazards/hazmaps/conterminous/index.php#2002). We recommend users try to use the much improved 2008 model if possible.
 
 #### Are time-dependent models supported?
 All USGS models and data provided by the UHT are time-independent. This may change in the future.
