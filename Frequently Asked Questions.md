@@ -11,7 +11,7 @@
 
 ### Models & Editions
 * [What models are supported?](#what-models-are-supported)
-* [Is the 2002 Conterminous U.S. model supported?](#is-the-conterminous-us-2002-model-supported)
+* [Is the 2002 Conterminous U.S. model supported?](#is-the-2002-conterminous-us-model-supported)
 * [Are time dependent models supported?](#are-time-dependent-models-supported)  
 * [Why are some site classes and spectral periods disabled?](#why-are-some-site-classes-and-spectral-periods-disabled)
 * [How do I enter a custom site class or Vs30?](#how-do-i-enter-a-custom-site-class-or-vs30)
