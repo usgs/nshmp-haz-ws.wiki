@@ -4,6 +4,7 @@
 * Java 8 JDK: [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) or [OpenJDK](http://openjdk.java.net/install/)
 * Projects needed in adjacent directories:
   * [nshmp-haz](https://github.com/usgs/nshmp-haz)
+  * nshmp-haz-ws (this project)
   * [2014 NSHM for the Conterminous U.S.](https://github.com/usgs/nshm-cous-2014)
   * [2008 NSHM for the Conterminous U.S.](https://github.com/usgs/nshm-cous-2008)
   * [2007 NSHM for Alaska](https://github.com/usgs/nshm-ak-2007)
