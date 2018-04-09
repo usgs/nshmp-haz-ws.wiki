@@ -1,4 +1,4 @@
-[Home]()  
+[Home](home)  
 [Building & Running](building-&-running)  
 [Editions Explained](editions-explained)  
 [Use Cases](use-cases)  

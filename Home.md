@@ -1,11 +1,11 @@
 
-***nshmp-haz-ws*** is a Java library developed by the U.S. Geological Survey ([USGS](https://www.usgs.gov)) National Seismic Hazard Mapping Project (NSHMP) earthquake hazards program ([EHP](http://earthquake.usgs.gov)) to support web services built on top of the *[nshmp-haz](https://github.com/usgs/nshmp-haz)* probabilistic seismic hazard analysis (PSHA) library.
+***nshmp-haz-ws*** is a web-service wrapper around the *[nshmp-haz](https://github.com/usgs/nshmp-haz)* probabilistic seismic hazard analysis (PSHA) platform. It is developed and maintained by the National Seismic Hazard Mapping Project ([NSHMP](https://earthquake.usgs.gov/hazards)) within the U.S. Geological Survey's ([USGS](https://www.usgs.gov))  earthquake hazards program ([EHP](http://earthquake.usgs.gov)).  
 
-This documentation describes components of the new USGS NSHMP [Unified Hazard Tool (UHT)](https://earthquake.usgs.gov/hazards/interactive/), including descriptions or examples of:
+*nshmp-haz-ws* web-services supply data to the USGS NSHMP [Unified Hazard Tool (UHT)](https://earthquake.usgs.gov/hazards/interactive/). While basic documentation on the use of the tool is available [here](https://earthquake.usgs.gov/hazards/interactive/documentation.php), this documentation describes the details of the underlying data and calculations, including descriptions or examples of:
 * The different [editions](editions-explained) of the hazard models the NSHMP produces.
+* Distinguishing features of different versions of each edition.
 * [Static vs. dynamic](editions-explained#static-vs-dynamic) data.
 * Common [use cases](use-cases).
 
-This documentation is being actively updated and improved based on user feedback for the UHT. It will supercede or supplant the limited documentation currently available via the [Documentation & Help](https://earthquake.usgs.gov/hazards/interactive/documentation.php) on the application page.
 
 
