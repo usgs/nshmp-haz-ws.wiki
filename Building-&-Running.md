@@ -56,14 +56,14 @@ Please see [`build.gradle`](https://github.com/usgs/nshmp-haz-ws/blob/master/bui
 ### Running 
 The nshmp-haz-ws application may be run as a Docker container.
 A public image is available on Docker Hub at
-[https://hub.docker.com/r/nshmp/nshmp-haz-ws](https://hub.docker.com/r/nshmp/nshmp-haz-ws)
+[https://hub.docker.com/r/usgsnshmp/nshmp-haz-ws](https://hub.docker.com/r/usgsnshmp/nshmp-haz-ws)
 which can be run with:
 
 ```bash
-docker run -p <PORT>:8080 -d nshmp/nshmp-haz-ws
+docker run -p <PORT>:8080 -d usgsnshmp/nshmp-haz-ws
 
 # Example
-docker run -p 8080:8080 -d nshmp/nshmp-haz-ws
+docker run -p 8080:8080 -d usgsnshmp/nshmp-haz-ws
 ```
 
 `<PORT>` should be replaced with an available port that is not in use. The application 
@@ -82,10 +82,10 @@ The `<PORT>` should be replaced with the same value to start the container.
 When running nshmp-haz-ws with Docker the initial (Xms) and maximum (Xmx) JVM memory sizes can
 be set with the environment flag (-e, -env):
 ```bash
-docker run -p <PORT>:8080 -e JAVA_OPTS="-Xms<INITIAL> -Xmx<MAX>" -d nshmp/nshmp-haz-ws
+docker run -p <PORT>:8080 -e JAVA_OPTS="-Xms<INITIAL> -Xmx<MAX>" -d usgsnshmp/nshmp-haz-ws
 
 # Example
-docker run -p 8080:8080 -e JAVA_OPTS="-Xms1g -Xmx8g" -d nshmp/nshmp-haz-ws
+docker run -p 8080:8080 -e JAVA_OPTS="-Xms1g -Xmx8g" -d usgsnshmp/nshmp-haz-ws
 ```
 
 Where `<INITIAL>` and `<MAX >`should be set to the desired initial and maximum memory sizes,
