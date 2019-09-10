@@ -53,6 +53,18 @@ Please see [`build.gradle`](https://github.com/usgs/nshmp-haz-ws/blob/master/bui
 ### Build requirements:
 - [Docker](https://docs.docker.com/install/)
 
+### Getting Latest Docker Image
+To ensure you are on the latest nshmp-haz-ws update, pull the image from Docker:
+
+```bash
+docker pull usgs/nshmp-haz-ws
+```
+
+### Docker Memory on Mac
+By default, Docker Desktop for Mac is set to use 2 GB runtime memory. To run nshmp-haz-ws, the 
+memory available to Docker must be [increased](https://docs.docker.com/docker-for-mac/#advanced)
+to a minimum of 4 GB.
+
 ### Running 
 The nshmp-haz-ws application may be run as a Docker container.
 A public image is available on Docker Hub at
