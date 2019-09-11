@@ -3,6 +3,5 @@
 [Editions Explained](editions-explained)  
 [UHT Release Notes](uht-release-notes)  
 [Use Cases](use-cases)  
-[Web Services](web-services)  
 [Legacy Tools](legacy-tools)  
 [FAQs](frequently-asked-questions)  
