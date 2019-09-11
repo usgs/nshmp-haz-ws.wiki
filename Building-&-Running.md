@@ -128,6 +128,8 @@ docker run -p 8080:8080 \
   usgs/nshmp-haz-ws
 ```
 
+To exclude a model from deploying set the version to `null`.
+
 ##### Default Repository Versions
 * nshmp-haz: master
 * nshm-ak-2007: master
