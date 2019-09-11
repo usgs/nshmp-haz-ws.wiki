@@ -91,6 +91,8 @@ http://localhost:8080/nshmp-haz-ws
 The `<PORT>` should be replaced with the same value to start the container.
 
 #### Running Customization
+
+##### Java Memory
 When running nshmp-haz-ws with Docker the initial (Xms) and maximum (Xmx) JVM memory sizes can
 be set with the environment flag (-e, -env):
 ```bash
@@ -103,7 +105,36 @@ docker run -p 8080:8080 -e JAVA_OPTS="-Xms1g -Xmx8g" -d usgs/nshmp-haz-ws
 Where `<INITIAL>` and `<MAX >`should be set to the desired initial and maximum memory sizes,
 respectively.
 
+##### Repository Versions
+When running the Docker image the version, branch, or commit may be supplied as arguments
+for nshmp-haz and the models:
 
+```bash
+docker run -p <PORT>:8080 \
+  -e NSHMP_HAZ_VERSION=some-version-or-branch-or-commit \
+  -e NSHM_AK_2007_VERSION=some-version-or-branch-or-commit \
+  -e NSHM_COUS_2008_VERSION=some-version-or-branch-or-commit \
+  -e NSHM_COUS_2014_VERSION=some-version-or-branch-or-commit \
+  -e NSHM_COUS_2018_VERSION=some-version-or-branch-or-commit \
+  usgs/nshmp-haz-ws
+
+# Example
+docker run -p 8080:8080 \
+  -e NSHMP_HAZ_VERSION=v1.2.0 \
+  -e NSHM_AK_2007_VERSION=master \
+  -e NSHM_COUS_2008_VERSION=master \
+  -e NSHM_COUS_2014_VERSION=v4.1.4 \
+  -e NSHM_COUS_2018_VERSION=master \
+  usgs/nshmp-haz-ws
+```
+
+##### Default Repository Versions
+* nshmp-haz: master
+* nshm-ak-2007: master
+* nshm-cous-2008: master
+* nshm-cous-2014: v4.1.4
+* nshm-cous-2014b: master
+* nshm-cous-2018: master
 
 ### Building
 A Docker image may additionaly be built from the source using the accompanying Dockerfile:
@@ -112,29 +143,6 @@ docker build -t <IMAGE_NAME>:<IAMGE_TAG> .
 
 # Example
 docker build -t nshmp-haz-ws:latest . 
-```
-
-#### Building Customization
-When building the Docker image the version, branch, or commit may be supplied as arguments
-for nshmp-haz and the models:
-
-```bash
-docker build \
---build-arg NSHMP_HAZ_VERSION=some-version-or-branch-or-commit \
---build-arg NSHM_AK_2007_VERSION=some-version-or-branch-or-commit \
---build-arg NSHM_COUS_2008_VERSION=some-version-or-branch-or-commit \
---build-arg NSHM_COUS_2014_VERSION=some-version-or-branch-or-commit \
---build-arg NSHM_COUS_2018_VERSION=some-version-or-branch-or-commit \
--t IMAGE_NAME:IMAGE_TAG .
-
-# Example
-docker build \
---build-arg NSHMP_HAZ_VERSION=master \
---build-arg NSHM_AK_2007_VERSION=master \
---build-arg NSHM_COUS_2008_VERSION=master \
---build-arg NSHM_COUS_2014_VERSION=master \
---build-arg NSHM_COUS_2018_VERSION=master \
--t nshmp-haz-ws:latest .
 ```
 
 ### Development
