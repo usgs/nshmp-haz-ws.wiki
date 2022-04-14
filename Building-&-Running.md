@@ -57,7 +57,7 @@ Please see [`build.gradle`](https://github.com/usgs/nshmp-haz-ws/blob/master/bui
 To ensure you are on the latest nshmp-haz-ws update, pull the image from Docker:
 
 ```bash
-docker pull usgs/nshmp-haz-ws-legacy
+docker pull usgs/nshmp-haz-ws
 ```
 
 ### Docker Memory on Mac
@@ -68,14 +68,14 @@ to a minimum of 4 GB.
 ### Running 
 The nshmp-haz-ws application may be run as a Docker container.
 A public image is available on Docker Hub at
-[https://hub.docker.com/r/usgs/nshmp-haz-ws-legacy](https://hub.docker.com/r/usgs/nshmp-haz-ws-legacy)
+[https://hub.docker.com/r/usgs/nshmp-haz-ws](https://hub.docker.com/r/usgs/nshmp-haz-ws)
 which can be run with:
 
 ```bash
-docker run -p <PORT>:8080 -d usgs/nshmp-haz-ws-legacy
+docker run -p <PORT>:8080 -d usgs/nshmp-haz-ws
 
 # Example
-docker run -p 8080:8080 -d usgs/nshmp-haz-ws-legacy
+docker run -p 8080:8080 -d usgs/nshmp-haz-ws
 ```
 
 `<PORT>` should be replaced with an available port that is not in use. The application
@@ -96,10 +96,10 @@ The `<PORT>` should be replaced with the same value to start the container.
 When running nshmp-haz-ws with Docker the initial (Xms) and maximum (Xmx) JVM memory sizes can
 be set with the environment flag (-e, -env):
 ```bash
-docker run -p <PORT>:8080 -e JAVA_OPTS="-Xms<INITIAL> -Xmx<MAX>" -d usgs/nshmp-haz-ws-legacy
+docker run -p <PORT>:8080 -e JAVA_OPTS="-Xms<INITIAL> -Xmx<MAX>" -d usgs/nshmp-haz-ws
 
 # Example
-docker run -p 8080:8080 -e JAVA_OPTS="-Xms1g -Xmx8g" -d usgs/nshmp-haz-ws-legacy
+docker run -p 8080:8080 -e JAVA_OPTS="-Xms1g -Xmx8g" -d usgs/nshmp-haz-ws
 ```
 
 Where `<INITIAL>` and `<MAX >`should be set to the desired initial and maximum memory sizes,
@@ -116,7 +116,7 @@ docker run -p <PORT>:8080 \
   -e NSHM_COUS_2008_VERSION=some-version-or-branch-or-commit \
   -e NSHM_COUS_2014_VERSION=some-version-or-branch-or-commit \
   -e NSHM_COUS_2018_VERSION=some-version-or-branch-or-commit \
-  usgs/nshmp-haz-ws-legacy
+  usgs/nshmp-haz-ws
 
 # Example
 docker run -p 8080:8080 \
@@ -125,7 +125,7 @@ docker run -p 8080:8080 \
   -e NSHM_COUS_2008_VERSION=master \
   -e NSHM_COUS_2014_VERSION=v4.1.4 \
   -e NSHM_COUS_2018_VERSION=master \
-  usgs/nshmp-haz-ws-legacy
+  usgs/nshmp-haz-ws
 ```
 
 To exclude a model from deploying set the version to `null`.
